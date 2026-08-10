@@ -1,0 +1,12 @@
+{
+  "id": "T5",
+  "title": "Rename tickets.getById across the stack",
+  "prompt": "Rename the Convex API tickets.getById to tickets.get and update all frontend call sites and hooks.",
+  "goldPaths": [
+    "apps/demo/convex/tickets.ts",
+    "apps/demo/src/hooks/useTicket.ts",
+    "apps/demo/src/pages/TicketDetailPage.tsx"
+  ],
+  "goldSymbols": ["getById", "useTicket", "api.tickets.getById"],
+  "notes": "Fan-out rename; calls_api edges should surface consumers."
+}

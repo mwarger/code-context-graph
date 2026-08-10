@@ -1,0 +1,160 @@
+{
+  "generatedAt": "2026-08-10T01:02:09.184Z",
+  "graphCommit": "unknown",
+  "nodes": 77,
+  "edges": 206,
+  "average": {
+    "precision": 0.274,
+    "recall": 0.883,
+    "f1": 0.415
+  },
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Change how ticket status is displayed",
+      "precision": 0.286,
+      "recall": 0.8,
+      "f1": 0.421,
+      "predictedCount": 14,
+      "goldCount": 5,
+      "hit": [
+        "apps/demo/src/components/TicketStatusBadge.tsx",
+        "apps/demo/shared/status.ts",
+        "apps/demo/src/components/TicketList.tsx",
+        "apps/demo/src/pages/TicketDetailPage.tsx"
+      ],
+      "miss": [],
+      "anchors": [
+        "component:TicketStatusBadge",
+        "file:apps/demo/src/components/TicketStatusBadge.tsx",
+        "api:tickets.list",
+        "api:tickets.updateStatus",
+        "component:TicketList"
+      ],
+      "notes": "Primary surface is TicketStatusBadge + statusTone tokens. Graph should help."
+    },
+    {
+      "id": "T2",
+      "title": "Add a new ticket priority level end-to-end",
+      "precision": 0.214,
+      "recall": 0.75,
+      "f1": 0.333,
+      "predictedCount": 14,
+      "goldCount": 4,
+      "hit": [
+        "apps/demo/convex/schema.ts",
+        "apps/demo/convex/tickets.ts",
+        "apps/demo/src/components/PriorityBadge.tsx"
+      ],
+      "miss": [
+        "apps/demo/shared/status.ts"
+      ],
+      "anchors": [
+        "component:TicketStatusBadge",
+        "component:PriorityBadge",
+        "file:apps/demo/src/components/TicketStatusBadge.tsx",
+        "file:apps/demo/src/components/PriorityBadge.tsx",
+        "component:TicketList"
+      ],
+      "notes": "Cross-layer schema → API validators → UI badge. Graph should help."
+    },
+    {
+      "id": "T3",
+      "title": "Restrict ticket list to current user's team by default",
+      "precision": 0.357,
+      "recall": 1,
+      "f1": 0.526,
+      "predictedCount": 14,
+      "goldCount": 5,
+      "hit": [
+        "apps/demo/src/pages/TicketListPage.tsx",
+        "apps/demo/src/hooks/useTickets.ts",
+        "apps/demo/convex/tickets.ts",
+        "apps/demo/src/hooks/useUsers.ts",
+        "apps/demo/convex/users.ts"
+      ],
+      "miss": [],
+      "anchors": [
+        "api:teams.list",
+        "api:users.listByTeam",
+        "api:tickets.list",
+        "api:comments.listByTicket",
+        "api:teams.getById"
+      ],
+      "notes": "Requires understanding list page filters + tickets.list args."
+    },
+    {
+      "id": "T4",
+      "title": "Show larger comment author avatars",
+      "precision": 0.357,
+      "recall": 1,
+      "f1": 0.526,
+      "predictedCount": 14,
+      "goldCount": 5,
+      "hit": [
+        "apps/demo/src/components/CommentList.tsx",
+        "apps/demo/src/components/UserAvatar.tsx",
+        "apps/demo/src/pages/TicketDetailPage.tsx",
+        "apps/demo/src/hooks/useComments.ts",
+        "apps/demo/convex/comments.ts"
+      ],
+      "miss": [],
+      "anchors": [
+        "api:comments.listByTicket",
+        "page:TicketDetailPage",
+        "file:apps/demo/src/pages/TicketDetailPage.tsx",
+        "page:TicketListPage",
+        "page:UsersPage"
+      ],
+      "notes": "UI-heavy; graph helps find CommentList + avatar component."
+    },
+    {
+      "id": "T5",
+      "title": "Rename tickets.getById across the stack",
+      "precision": 0.214,
+      "recall": 1,
+      "f1": 0.353,
+      "predictedCount": 14,
+      "goldCount": 3,
+      "hit": [
+        "apps/demo/convex/tickets.ts",
+        "apps/demo/src/hooks/useTicket.ts",
+        "apps/demo/src/pages/TicketDetailPage.tsx"
+      ],
+      "miss": [],
+      "anchors": [
+        "api:tickets.getById",
+        "api:comments.listByTicket",
+        "api:tickets.list",
+        "api:tickets.updateStatus",
+        "api:tickets.assign"
+      ],
+      "notes": "Fan-out rename; calls_api edges should surface consumers."
+    },
+    {
+      "id": "T6",
+      "title": "Fix wrong status transition allowed in UI",
+      "precision": 0.214,
+      "recall": 0.75,
+      "f1": 0.333,
+      "predictedCount": 14,
+      "goldCount": 4,
+      "hit": [
+        "apps/demo/src/components/StatusSelect.tsx",
+        "apps/demo/convex/tickets.ts",
+        "apps/demo/src/lib/status.test.ts"
+      ],
+      "miss": [
+        "apps/demo/shared/status.ts"
+      ],
+      "anchors": [
+        "component:TicketStatusBadge",
+        "file:apps/demo/src/components/TicketStatusBadge.tsx",
+        "component:StatusSelect",
+        "file:apps/demo/src/components/StatusSelect.tsx",
+        "api:users.list"
+      ],
+      "notes": "Logic-centric. Graph helps less if agent greps the error string; include as potential neutral/negative case."
+    }
+  ]
+}

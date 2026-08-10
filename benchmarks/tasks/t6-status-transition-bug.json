@@ -1,0 +1,17 @@
+{
+  "id": "T6",
+  "title": "Fix wrong status transition allowed in UI",
+  "prompt": "Users can select open → resolved in some paths even though product rules forbid skipping in_progress. Find the rule and ensure UI and mutation agree.",
+  "goldPaths": [
+    "apps/demo/shared/status.ts",
+    "apps/demo/src/components/StatusSelect.tsx",
+    "apps/demo/convex/tickets.ts",
+    "apps/demo/src/lib/status.test.ts"
+  ],
+  "goldSymbols": [
+    "isAllowedStatusTransition",
+    "StatusSelect",
+    "updateStatus"
+  ],
+  "notes": "Logic-centric. Graph helps less if agent greps the error string; include as potential neutral/negative case."
+}

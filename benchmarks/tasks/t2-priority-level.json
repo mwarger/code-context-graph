@@ -1,0 +1,13 @@
+{
+  "id": "T2",
+  "title": "Add a new ticket priority level end-to-end",
+  "prompt": "Add a new ticket priority level called critical end-to-end: schema validation, any ranking helpers, and the priority badge UI.",
+  "goldPaths": [
+    "apps/demo/convex/schema.ts",
+    "apps/demo/convex/tickets.ts",
+    "apps/demo/shared/status.ts",
+    "apps/demo/src/components/PriorityBadge.tsx"
+  ],
+  "goldSymbols": ["priority", "PriorityBadge", "priorityRank", "priorityLabel"],
+  "notes": "Cross-layer schema → API validators → UI badge. Graph should help."
+}

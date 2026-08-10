@@ -1,0 +1,18 @@
+{
+  "sessionId": "YYYY-MM-DD-agent-name",
+  "agent": "claude-code | codex | other",
+  "model": "",
+  "graphCommit": "",
+  "runs": [
+    {
+      "taskId": "T1",
+      "condition": "baseline",
+      "secondsToFirstGoldFile": null,
+      "toolCallsUntilGold": null,
+      "filesInspectedUntilGold": null,
+      "tokens": null,
+      "surfaceFound": null,
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "T1",
+  "title": "Change how ticket status is displayed",
+  "prompt": "Change how ticket status is displayed so resolved tickets are higher contrast and easier to scan in the list and detail views.",
+  "goldPaths": [
+    "apps/demo/src/components/TicketStatusBadge.tsx",
+    "apps/demo/shared/status.ts",
+    "apps/demo/src/lib/status.ts",
+    "apps/demo/src/components/TicketList.tsx",
+    "apps/demo/src/pages/TicketDetailPage.tsx"
+  ],
+  "goldSymbols": ["TicketStatusBadge", "statusTone", "statusLabel"],
+  "notes": "Primary surface is TicketStatusBadge + statusTone tokens. Graph should help."
+}

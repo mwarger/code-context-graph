@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+.env*.local
+
+# Convex local
+.convex/
+apps/demo/.env.local
+
+# Build outputs
+apps/*/dist
+packages/*/dist
+
+# Generated graph can be rebuilt; keep sample committed separately
+graph/graph.local.json
+
+# Editor / agent noise
+.idea/
+.vscode/
+.claude/
+.cursor/
+.tmp/
+coverage/

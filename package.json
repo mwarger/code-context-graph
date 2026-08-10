@@ -1,0 +1,38 @@
+{
+  "name": "code-context-graph",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent-oriented software context graph: deterministic stack relationships for coding agents",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run --filter '@ccg/*' build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "graph:build": "bun run packages/cli/src/index.ts build",
+    "graph:inspect": "bun run packages/cli/src/index.ts inspect",
+    "graph:context": "bun run packages/cli/src/index.ts context",
+    "graph:stats": "bun run packages/cli/src/index.ts stats",
+    "demo": "bun run --filter @ccg/demo dev",
+    "explorer": "bun run --filter @ccg/explorer dev",
+    "benchmark:score": "bun run benchmarks/harness/score-pack.ts",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@ccg/cli": "workspace:*",
+    "@ccg/graph-core": "workspace:*",
+    "@ccg/graph-extract": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

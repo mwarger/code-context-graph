@@ -1,0 +1,2363 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-10T01:02:23.191Z",
+  "repoCommit": "35a6ee8",
+  "root": "apps/demo",
+  "nodes": [
+    {
+      "id": "schema:users",
+      "kind": "schema",
+      "label": "users",
+      "layer": "schema",
+      "path": "apps/demo/convex/schema.ts",
+      "symbol": "users",
+      "meta": {
+        "source": "defineTable"
+      }
+    },
+    {
+      "id": "schema:teams",
+      "kind": "schema",
+      "label": "teams",
+      "layer": "schema",
+      "path": "apps/demo/convex/schema.ts",
+      "symbol": "teams",
+      "meta": {
+        "source": "defineTable"
+      }
+    },
+    {
+      "id": "schema:tickets",
+      "kind": "schema",
+      "label": "tickets",
+      "layer": "schema",
+      "path": "apps/demo/convex/schema.ts",
+      "symbol": "tickets",
+      "meta": {
+        "source": "defineTable"
+      }
+    },
+    {
+      "id": "schema:comments",
+      "kind": "schema",
+      "label": "comments",
+      "layer": "schema",
+      "path": "apps/demo/convex/schema.ts",
+      "symbol": "comments",
+      "meta": {
+        "source": "defineTable"
+      }
+    },
+    {
+      "id": "schema:tags",
+      "kind": "schema",
+      "label": "tags",
+      "layer": "schema",
+      "path": "apps/demo/convex/schema.ts",
+      "symbol": "tags",
+      "meta": {
+        "source": "defineTable"
+      }
+    },
+    {
+      "id": "schema:ticketTags",
+      "kind": "schema",
+      "label": "ticketTags",
+      "layer": "schema",
+      "path": "apps/demo/convex/schema.ts",
+      "symbol": "ticketTags",
+      "meta": {
+        "source": "defineTable"
+      }
+    },
+    {
+      "id": "schema:auditEvents",
+      "kind": "schema",
+      "label": "auditEvents",
+      "layer": "schema",
+      "path": "apps/demo/convex/schema.ts",
+      "symbol": "auditEvents",
+      "meta": {
+        "source": "defineTable"
+      }
+    },
+    {
+      "id": "file:apps/demo/convex/schema.ts",
+      "kind": "file",
+      "label": "schema.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/schema.ts"
+    },
+    {
+      "id": "file:apps/demo/convex/comments.ts",
+      "kind": "file",
+      "label": "comments.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/comments.ts"
+    },
+    {
+      "id": "api:comments.listByTicket",
+      "kind": "api",
+      "label": "comments.listByTicket",
+      "layer": "api",
+      "path": "apps/demo/convex/comments.ts",
+      "symbol": "listByTicket",
+      "meta": {
+        "convexKind": "query",
+        "module": "comments"
+      }
+    },
+    {
+      "id": "api:comments.add",
+      "kind": "api",
+      "label": "comments.add",
+      "layer": "api",
+      "path": "apps/demo/convex/comments.ts",
+      "symbol": "add",
+      "meta": {
+        "convexKind": "mutation",
+        "module": "comments"
+      }
+    },
+    {
+      "id": "file:apps/demo/convex/seed.ts",
+      "kind": "file",
+      "label": "seed.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/seed.ts"
+    },
+    {
+      "id": "api:seed.run",
+      "kind": "api",
+      "label": "seed.run",
+      "layer": "api",
+      "path": "apps/demo/convex/seed.ts",
+      "symbol": "run",
+      "meta": {
+        "convexKind": "mutation",
+        "module": "seed"
+      }
+    },
+    {
+      "id": "file:apps/demo/convex/teams.ts",
+      "kind": "file",
+      "label": "teams.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/teams.ts"
+    },
+    {
+      "id": "api:teams.list",
+      "kind": "api",
+      "label": "teams.list",
+      "layer": "api",
+      "path": "apps/demo/convex/teams.ts",
+      "symbol": "list",
+      "meta": {
+        "convexKind": "query",
+        "module": "teams"
+      }
+    },
+    {
+      "id": "api:teams.getById",
+      "kind": "api",
+      "label": "teams.getById",
+      "layer": "api",
+      "path": "apps/demo/convex/teams.ts",
+      "symbol": "getById",
+      "meta": {
+        "convexKind": "query",
+        "module": "teams"
+      }
+    },
+    {
+      "id": "file:apps/demo/convex/users.ts",
+      "kind": "file",
+      "label": "users.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/users.ts"
+    },
+    {
+      "id": "api:users.list",
+      "kind": "api",
+      "label": "users.list",
+      "layer": "api",
+      "path": "apps/demo/convex/users.ts",
+      "symbol": "list",
+      "meta": {
+        "convexKind": "query",
+        "module": "users"
+      }
+    },
+    {
+      "id": "api:users.getById",
+      "kind": "api",
+      "label": "users.getById",
+      "layer": "api",
+      "path": "apps/demo/convex/users.ts",
+      "symbol": "getById",
+      "meta": {
+        "convexKind": "query",
+        "module": "users"
+      }
+    },
+    {
+      "id": "api:users.listByTeam",
+      "kind": "api",
+      "label": "users.listByTeam",
+      "layer": "api",
+      "path": "apps/demo/convex/users.ts",
+      "symbol": "listByTeam",
+      "meta": {
+        "convexKind": "query",
+        "module": "users"
+      }
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts",
+      "kind": "file",
+      "label": "tickets.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/tickets.ts"
+    },
+    {
+      "id": "api:tickets.list",
+      "kind": "api",
+      "label": "tickets.list",
+      "layer": "api",
+      "path": "apps/demo/convex/tickets.ts",
+      "symbol": "list",
+      "meta": {
+        "convexKind": "query",
+        "module": "tickets"
+      }
+    },
+    {
+      "id": "api:tickets.getById",
+      "kind": "api",
+      "label": "tickets.getById",
+      "layer": "api",
+      "path": "apps/demo/convex/tickets.ts",
+      "symbol": "getById",
+      "meta": {
+        "convexKind": "query",
+        "module": "tickets"
+      }
+    },
+    {
+      "id": "api:tickets.updateStatus",
+      "kind": "api",
+      "label": "tickets.updateStatus",
+      "layer": "api",
+      "path": "apps/demo/convex/tickets.ts",
+      "symbol": "updateStatus",
+      "meta": {
+        "convexKind": "mutation",
+        "module": "tickets"
+      }
+    },
+    {
+      "id": "api:tickets.assign",
+      "kind": "api",
+      "label": "tickets.assign",
+      "layer": "api",
+      "path": "apps/demo/convex/tickets.ts",
+      "symbol": "assign",
+      "meta": {
+        "convexKind": "mutation",
+        "module": "tickets"
+      }
+    },
+    {
+      "id": "api:tickets.create",
+      "kind": "api",
+      "label": "tickets.create",
+      "layer": "api",
+      "path": "apps/demo/convex/tickets.ts",
+      "symbol": "create",
+      "meta": {
+        "convexKind": "mutation",
+        "module": "tickets"
+      }
+    },
+    {
+      "id": "file:apps/demo/shared/status.ts",
+      "kind": "file",
+      "label": "status.ts",
+      "layer": "file",
+      "path": "apps/demo/shared/status.ts"
+    },
+    {
+      "id": "other:isAllowedStatusTransition",
+      "kind": "other",
+      "label": "isAllowedStatusTransition",
+      "layer": "other",
+      "path": "apps/demo/shared/status.ts",
+      "symbol": "isAllowedStatusTransition",
+      "meta": {
+        "domainHelper": true
+      }
+    },
+    {
+      "id": "other:statusLabel",
+      "kind": "other",
+      "label": "statusLabel",
+      "layer": "other",
+      "path": "apps/demo/shared/status.ts",
+      "symbol": "statusLabel",
+      "meta": {
+        "domainHelper": true
+      }
+    },
+    {
+      "id": "other:statusTone",
+      "kind": "other",
+      "label": "statusTone",
+      "layer": "other",
+      "path": "apps/demo/shared/status.ts",
+      "symbol": "statusTone",
+      "meta": {
+        "domainHelper": true
+      }
+    },
+    {
+      "id": "other:priorityRank",
+      "kind": "other",
+      "label": "priorityRank",
+      "layer": "other",
+      "path": "apps/demo/shared/status.ts",
+      "symbol": "priorityRank",
+      "meta": {
+        "domainHelper": true
+      }
+    },
+    {
+      "id": "other:priorityLabel",
+      "kind": "other",
+      "label": "priorityLabel",
+      "layer": "other",
+      "path": "apps/demo/shared/status.ts",
+      "symbol": "priorityLabel",
+      "meta": {
+        "domainHelper": true
+      }
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx",
+      "kind": "file",
+      "label": "OfflineDemo.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/OfflineDemo.tsx"
+    },
+    {
+      "id": "component:OfflineDemo",
+      "kind": "component",
+      "label": "OfflineDemo",
+      "layer": "component",
+      "path": "apps/demo/src/OfflineDemo.tsx",
+      "symbol": "OfflineDemo"
+    },
+    {
+      "id": "file:apps/demo/src/main.tsx",
+      "kind": "file",
+      "label": "main.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/main.tsx"
+    },
+    {
+      "id": "file:apps/demo/src/AppShell.tsx",
+      "kind": "file",
+      "label": "AppShell.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/AppShell.tsx"
+    },
+    {
+      "id": "component:AppShell",
+      "kind": "component",
+      "label": "AppShell",
+      "layer": "component",
+      "path": "apps/demo/src/AppShell.tsx",
+      "symbol": "AppShell"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketStatusBadge.tsx",
+      "kind": "file",
+      "label": "TicketStatusBadge.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/components/TicketStatusBadge.tsx"
+    },
+    {
+      "id": "component:TicketStatusBadge",
+      "kind": "component",
+      "label": "TicketStatusBadge",
+      "layer": "component",
+      "path": "apps/demo/src/components/TicketStatusBadge.tsx",
+      "symbol": "TicketStatusBadge"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketList.tsx",
+      "kind": "file",
+      "label": "TicketList.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/components/TicketList.tsx"
+    },
+    {
+      "id": "component:TicketList",
+      "kind": "component",
+      "label": "TicketList",
+      "layer": "component",
+      "path": "apps/demo/src/components/TicketList.tsx",
+      "symbol": "TicketList"
+    },
+    {
+      "id": "file:apps/demo/src/components/PriorityBadge.tsx",
+      "kind": "file",
+      "label": "PriorityBadge.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/components/PriorityBadge.tsx"
+    },
+    {
+      "id": "component:PriorityBadge",
+      "kind": "component",
+      "label": "PriorityBadge",
+      "layer": "component",
+      "path": "apps/demo/src/components/PriorityBadge.tsx",
+      "symbol": "PriorityBadge"
+    },
+    {
+      "id": "file:apps/demo/src/components/StatusSelect.tsx",
+      "kind": "file",
+      "label": "StatusSelect.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/components/StatusSelect.tsx"
+    },
+    {
+      "id": "component:StatusSelect",
+      "kind": "component",
+      "label": "StatusSelect",
+      "layer": "component",
+      "path": "apps/demo/src/components/StatusSelect.tsx",
+      "symbol": "StatusSelect"
+    },
+    {
+      "id": "file:apps/demo/src/components/CommentList.tsx",
+      "kind": "file",
+      "label": "CommentList.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/components/CommentList.tsx"
+    },
+    {
+      "id": "component:CommentList",
+      "kind": "component",
+      "label": "CommentList",
+      "layer": "component",
+      "path": "apps/demo/src/components/CommentList.tsx",
+      "symbol": "CommentList"
+    },
+    {
+      "id": "file:apps/demo/src/components/UserAvatar.tsx",
+      "kind": "file",
+      "label": "UserAvatar.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/components/UserAvatar.tsx"
+    },
+    {
+      "id": "component:UserAvatar",
+      "kind": "component",
+      "label": "UserAvatar",
+      "layer": "component",
+      "path": "apps/demo/src/components/UserAvatar.tsx",
+      "symbol": "UserAvatar"
+    },
+    {
+      "id": "file:apps/demo/src/routes.tsx",
+      "kind": "file",
+      "label": "routes.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/routes.tsx"
+    },
+    {
+      "id": "route:/",
+      "kind": "route",
+      "label": "/",
+      "layer": "route",
+      "path": "apps/demo/src/routes.tsx",
+      "symbol": "/"
+    },
+    {
+      "id": "page:AppShell",
+      "kind": "page",
+      "label": "AppShell",
+      "layer": "page",
+      "path": "apps/demo/src/routes.tsx",
+      "symbol": "AppShell"
+    },
+    {
+      "id": "route:/tickets/:ticketId",
+      "kind": "route",
+      "label": "/tickets/:ticketId",
+      "layer": "route",
+      "path": "apps/demo/src/routes.tsx",
+      "symbol": "/tickets/:ticketId"
+    },
+    {
+      "id": "page:TicketListPage",
+      "kind": "page",
+      "label": "TicketListPage",
+      "layer": "page",
+      "path": "apps/demo/src/routes.tsx",
+      "symbol": "TicketListPage"
+    },
+    {
+      "id": "route:/users",
+      "kind": "route",
+      "label": "/users",
+      "layer": "route",
+      "path": "apps/demo/src/routes.tsx",
+      "symbol": "/users"
+    },
+    {
+      "id": "page:TicketDetailPage",
+      "kind": "page",
+      "label": "TicketDetailPage",
+      "layer": "page",
+      "path": "apps/demo/src/routes.tsx",
+      "symbol": "TicketDetailPage"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTicket.ts",
+      "kind": "file",
+      "label": "useTicket.ts",
+      "layer": "file",
+      "path": "apps/demo/src/hooks/useTicket.ts"
+    },
+    {
+      "id": "hook:useTicket",
+      "kind": "hook",
+      "label": "useTicket",
+      "layer": "hook",
+      "path": "apps/demo/src/hooks/useTicket.ts",
+      "symbol": "useTicket"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useComments.ts",
+      "kind": "file",
+      "label": "useComments.ts",
+      "layer": "file",
+      "path": "apps/demo/src/hooks/useComments.ts"
+    },
+    {
+      "id": "hook:useComments",
+      "kind": "hook",
+      "label": "useComments",
+      "layer": "hook",
+      "path": "apps/demo/src/hooks/useComments.ts",
+      "symbol": "useComments"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useUsers.ts",
+      "kind": "file",
+      "label": "useUsers.ts",
+      "layer": "file",
+      "path": "apps/demo/src/hooks/useUsers.ts"
+    },
+    {
+      "id": "hook:useUsers",
+      "kind": "hook",
+      "label": "useUsers",
+      "layer": "hook",
+      "path": "apps/demo/src/hooks/useUsers.ts",
+      "symbol": "useUsers"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTickets.ts",
+      "kind": "file",
+      "label": "useTickets.ts",
+      "layer": "file",
+      "path": "apps/demo/src/hooks/useTickets.ts"
+    },
+    {
+      "id": "hook:useTickets",
+      "kind": "hook",
+      "label": "useTickets",
+      "layer": "hook",
+      "path": "apps/demo/src/hooks/useTickets.ts",
+      "symbol": "useTickets"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTeams.ts",
+      "kind": "file",
+      "label": "useTeams.ts",
+      "layer": "file",
+      "path": "apps/demo/src/hooks/useTeams.ts"
+    },
+    {
+      "id": "hook:useTeams",
+      "kind": "hook",
+      "label": "useTeams",
+      "layer": "hook",
+      "path": "apps/demo/src/hooks/useTeams.ts",
+      "symbol": "useTeams"
+    },
+    {
+      "id": "file:apps/demo/src/lib/status.ts",
+      "kind": "file",
+      "label": "status.ts",
+      "layer": "file",
+      "path": "apps/demo/src/lib/status.ts"
+    },
+    {
+      "id": "test:apps/demo/src/lib/status.test.ts",
+      "kind": "test",
+      "label": "status.test.ts",
+      "layer": "test",
+      "path": "apps/demo/src/lib/status.test.ts"
+    },
+    {
+      "id": "file:apps/demo/src/pages/UsersPage.tsx",
+      "kind": "file",
+      "label": "UsersPage.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/pages/UsersPage.tsx"
+    },
+    {
+      "id": "page:UsersPage",
+      "kind": "page",
+      "label": "UsersPage",
+      "layer": "page",
+      "path": "apps/demo/src/pages/UsersPage.tsx",
+      "symbol": "UsersPage"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "kind": "file",
+      "label": "TicketListPage.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/pages/TicketListPage.tsx"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "kind": "file",
+      "label": "TicketDetailPage.tsx",
+      "layer": "file",
+      "path": "apps/demo/src/pages/TicketDetailPage.tsx"
+    },
+    {
+      "id": "file:apps/demo/convex/_generated/server.ts",
+      "kind": "file",
+      "label": "server.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/_generated/server.ts"
+    },
+    {
+      "id": "file:apps/demo/vite.config.ts",
+      "kind": "file",
+      "label": "vite.config.ts",
+      "layer": "file",
+      "path": "apps/demo/vite.config.ts"
+    },
+    {
+      "id": "file:apps/demo/src/styles.css",
+      "kind": "file",
+      "label": "styles.css",
+      "layer": "file",
+      "path": "apps/demo/src/styles.css"
+    },
+    {
+      "id": "file:apps/demo/convex/_generated/api.ts",
+      "kind": "file",
+      "label": "api.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/_generated/api.ts"
+    },
+    {
+      "id": "file:apps/demo/convex/_generated/dataModel.ts",
+      "kind": "file",
+      "label": "dataModel.ts",
+      "layer": "file",
+      "path": "apps/demo/convex/_generated/dataModel.ts"
+    }
+  ],
+  "edges": [
+    {
+      "id": "file:apps/demo/convex/schema.ts->schema:users:defines",
+      "source": "file:apps/demo/convex/schema.ts",
+      "target": "schema:users",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "defineTable"
+    },
+    {
+      "id": "file:apps/demo/convex/schema.ts->schema:teams:defines",
+      "source": "file:apps/demo/convex/schema.ts",
+      "target": "schema:teams",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "defineTable"
+    },
+    {
+      "id": "file:apps/demo/convex/schema.ts->schema:tickets:defines",
+      "source": "file:apps/demo/convex/schema.ts",
+      "target": "schema:tickets",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "defineTable"
+    },
+    {
+      "id": "file:apps/demo/convex/schema.ts->schema:comments:defines",
+      "source": "file:apps/demo/convex/schema.ts",
+      "target": "schema:comments",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "defineTable"
+    },
+    {
+      "id": "file:apps/demo/convex/schema.ts->schema:tags:defines",
+      "source": "file:apps/demo/convex/schema.ts",
+      "target": "schema:tags",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "defineTable"
+    },
+    {
+      "id": "file:apps/demo/convex/schema.ts->schema:ticketTags:defines",
+      "source": "file:apps/demo/convex/schema.ts",
+      "target": "schema:ticketTags",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "defineTable"
+    },
+    {
+      "id": "file:apps/demo/convex/schema.ts->schema:auditEvents:defines",
+      "source": "file:apps/demo/convex/schema.ts",
+      "target": "schema:auditEvents",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "defineTable"
+    },
+    {
+      "id": "file:apps/demo/convex/comments.ts->api:comments.listByTicket:defines",
+      "source": "file:apps/demo/convex/comments.ts",
+      "target": "api:comments.listByTicket",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:comments.listByTicket->schema:comments:writes_table",
+      "source": "api:comments.listByTicket",
+      "target": "schema:comments",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"comments\""
+    },
+    {
+      "id": "api:comments.listByTicket->schema:comments:exposes",
+      "source": "api:comments.listByTicket",
+      "target": "schema:comments",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:comments.listByTicket->schema:users:reads_table",
+      "source": "api:comments.listByTicket",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref users"
+    },
+    {
+      "id": "api:comments.listByTicket->schema:tickets:reads_table",
+      "source": "api:comments.listByTicket",
+      "target": "schema:tickets",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref tickets"
+    },
+    {
+      "id": "file:apps/demo/convex/comments.ts->api:comments.add:defines",
+      "source": "file:apps/demo/convex/comments.ts",
+      "target": "api:comments.add",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "mutation"
+    },
+    {
+      "id": "api:comments.add->schema:comments:writes_table",
+      "source": "api:comments.add",
+      "target": "schema:comments",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"comments\""
+    },
+    {
+      "id": "api:comments.add->schema:comments:exposes",
+      "source": "api:comments.add",
+      "target": "schema:comments",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:comments.add->schema:users:reads_table",
+      "source": "api:comments.add",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref users"
+    },
+    {
+      "id": "api:comments.add->schema:tickets:reads_table",
+      "source": "api:comments.add",
+      "target": "schema:tickets",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref tickets"
+    },
+    {
+      "id": "file:apps/demo/convex/seed.ts->api:seed.run:defines",
+      "source": "file:apps/demo/convex/seed.ts",
+      "target": "api:seed.run",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "mutation"
+    },
+    {
+      "id": "api:seed.run->schema:teams:reads_table",
+      "source": "api:seed.run",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"teams\""
+    },
+    {
+      "id": "api:seed.run->schema:teams:exposes",
+      "source": "api:seed.run",
+      "target": "schema:teams",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:seed.run->schema:teams:writes_table",
+      "source": "api:seed.run",
+      "target": "schema:teams",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"teams\""
+    },
+    {
+      "id": "api:seed.run->schema:users:writes_table",
+      "source": "api:seed.run",
+      "target": "schema:users",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"users\""
+    },
+    {
+      "id": "api:seed.run->schema:users:exposes",
+      "source": "api:seed.run",
+      "target": "schema:users",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:seed.run->schema:tags:writes_table",
+      "source": "api:seed.run",
+      "target": "schema:tags",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"tags\""
+    },
+    {
+      "id": "api:seed.run->schema:tags:exposes",
+      "source": "api:seed.run",
+      "target": "schema:tags",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:seed.run->schema:tickets:writes_table",
+      "source": "api:seed.run",
+      "target": "schema:tickets",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"tickets\""
+    },
+    {
+      "id": "api:seed.run->schema:tickets:exposes",
+      "source": "api:seed.run",
+      "target": "schema:tickets",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:seed.run->schema:ticketTags:writes_table",
+      "source": "api:seed.run",
+      "target": "schema:ticketTags",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"ticketTags\""
+    },
+    {
+      "id": "api:seed.run->schema:ticketTags:exposes",
+      "source": "api:seed.run",
+      "target": "schema:ticketTags",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:seed.run->schema:comments:writes_table",
+      "source": "api:seed.run",
+      "target": "schema:comments",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"comments\""
+    },
+    {
+      "id": "api:seed.run->schema:comments:exposes",
+      "source": "api:seed.run",
+      "target": "schema:comments",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:seed.run->schema:auditEvents:writes_table",
+      "source": "api:seed.run",
+      "target": "schema:auditEvents",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"auditEvents\""
+    },
+    {
+      "id": "api:seed.run->schema:auditEvents:exposes",
+      "source": "api:seed.run",
+      "target": "schema:auditEvents",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "file:apps/demo/convex/teams.ts->api:teams.list:defines",
+      "source": "file:apps/demo/convex/teams.ts",
+      "target": "api:teams.list",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:teams.list->schema:teams:reads_table",
+      "source": "api:teams.list",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"teams\""
+    },
+    {
+      "id": "api:teams.list->schema:teams:exposes",
+      "source": "api:teams.list",
+      "target": "schema:teams",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "file:apps/demo/convex/teams.ts->api:teams.getById:defines",
+      "source": "file:apps/demo/convex/teams.ts",
+      "target": "api:teams.getById",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:teams.getById->schema:teams:reads_table",
+      "source": "api:teams.getById",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"teams\""
+    },
+    {
+      "id": "api:teams.getById->schema:teams:exposes",
+      "source": "api:teams.getById",
+      "target": "schema:teams",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "file:apps/demo/convex/users.ts->api:users.list:defines",
+      "source": "file:apps/demo/convex/users.ts",
+      "target": "api:users.list",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:users.list->schema:users:reads_table",
+      "source": "api:users.list",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"users\""
+    },
+    {
+      "id": "api:users.list->schema:users:exposes",
+      "source": "api:users.list",
+      "target": "schema:users",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:users.list->schema:teams:reads_table",
+      "source": "api:users.list",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "file:apps/demo/convex/users.ts->api:users.getById:defines",
+      "source": "file:apps/demo/convex/users.ts",
+      "target": "api:users.getById",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:users.getById->schema:users:reads_table",
+      "source": "api:users.getById",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"users\""
+    },
+    {
+      "id": "api:users.getById->schema:users:exposes",
+      "source": "api:users.getById",
+      "target": "schema:users",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:users.getById->schema:teams:reads_table",
+      "source": "api:users.getById",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "file:apps/demo/convex/users.ts->api:users.listByTeam:defines",
+      "source": "file:apps/demo/convex/users.ts",
+      "target": "api:users.listByTeam",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:users.listByTeam->schema:users:reads_table",
+      "source": "api:users.listByTeam",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"users\""
+    },
+    {
+      "id": "api:users.listByTeam->schema:users:exposes",
+      "source": "api:users.listByTeam",
+      "target": "schema:users",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:users.listByTeam->schema:teams:reads_table",
+      "source": "api:users.listByTeam",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts->api:tickets.list:defines",
+      "source": "file:apps/demo/convex/tickets.ts",
+      "target": "api:tickets.list",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:tickets.list->schema:tickets:reads_table",
+      "source": "api:tickets.list",
+      "target": "schema:tickets",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"tickets\""
+    },
+    {
+      "id": "api:tickets.list->schema:tickets:exposes",
+      "source": "api:tickets.list",
+      "target": "schema:tickets",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.list->schema:auditEvents:writes_table",
+      "source": "api:tickets.list",
+      "target": "schema:auditEvents",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"auditEvents\""
+    },
+    {
+      "id": "api:tickets.list->schema:auditEvents:exposes",
+      "source": "api:tickets.list",
+      "target": "schema:auditEvents",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.list->schema:tickets:writes_table",
+      "source": "api:tickets.list",
+      "target": "schema:tickets",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"tickets\""
+    },
+    {
+      "id": "api:tickets.list->schema:users:reads_table",
+      "source": "api:tickets.list",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref users"
+    },
+    {
+      "id": "api:tickets.list->schema:teams:reads_table",
+      "source": "api:tickets.list",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "api:tickets.list->schema:ticketTags:reads_table",
+      "source": "api:tickets.list",
+      "target": "schema:ticketTags",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref ticketTags"
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts->api:tickets.getById:defines",
+      "source": "file:apps/demo/convex/tickets.ts",
+      "target": "api:tickets.getById",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "query"
+    },
+    {
+      "id": "api:tickets.getById->schema:tickets:reads_table",
+      "source": "api:tickets.getById",
+      "target": "schema:tickets",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"tickets\""
+    },
+    {
+      "id": "api:tickets.getById->schema:tickets:exposes",
+      "source": "api:tickets.getById",
+      "target": "schema:tickets",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.getById->schema:auditEvents:writes_table",
+      "source": "api:tickets.getById",
+      "target": "schema:auditEvents",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"auditEvents\""
+    },
+    {
+      "id": "api:tickets.getById->schema:auditEvents:exposes",
+      "source": "api:tickets.getById",
+      "target": "schema:auditEvents",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.getById->schema:tickets:writes_table",
+      "source": "api:tickets.getById",
+      "target": "schema:tickets",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"tickets\""
+    },
+    {
+      "id": "api:tickets.getById->schema:users:reads_table",
+      "source": "api:tickets.getById",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref users"
+    },
+    {
+      "id": "api:tickets.getById->schema:teams:reads_table",
+      "source": "api:tickets.getById",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "api:tickets.getById->schema:ticketTags:reads_table",
+      "source": "api:tickets.getById",
+      "target": "schema:ticketTags",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref ticketTags"
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts->api:tickets.updateStatus:defines",
+      "source": "file:apps/demo/convex/tickets.ts",
+      "target": "api:tickets.updateStatus",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "mutation"
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:tickets:reads_table",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:tickets",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"tickets\""
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:tickets:exposes",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:tickets",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:auditEvents:writes_table",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:auditEvents",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"auditEvents\""
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:auditEvents:exposes",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:auditEvents",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:tickets:writes_table",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:tickets",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"tickets\""
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:users:reads_table",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref users"
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:teams:reads_table",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "api:tickets.updateStatus->schema:ticketTags:reads_table",
+      "source": "api:tickets.updateStatus",
+      "target": "schema:ticketTags",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref ticketTags"
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts->api:tickets.assign:defines",
+      "source": "file:apps/demo/convex/tickets.ts",
+      "target": "api:tickets.assign",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "mutation"
+    },
+    {
+      "id": "api:tickets.assign->schema:tickets:reads_table",
+      "source": "api:tickets.assign",
+      "target": "schema:tickets",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"tickets\""
+    },
+    {
+      "id": "api:tickets.assign->schema:tickets:exposes",
+      "source": "api:tickets.assign",
+      "target": "schema:tickets",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.assign->schema:auditEvents:writes_table",
+      "source": "api:tickets.assign",
+      "target": "schema:auditEvents",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"auditEvents\""
+    },
+    {
+      "id": "api:tickets.assign->schema:auditEvents:exposes",
+      "source": "api:tickets.assign",
+      "target": "schema:auditEvents",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.assign->schema:tickets:writes_table",
+      "source": "api:tickets.assign",
+      "target": "schema:tickets",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"tickets\""
+    },
+    {
+      "id": "api:tickets.assign->schema:users:reads_table",
+      "source": "api:tickets.assign",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref users"
+    },
+    {
+      "id": "api:tickets.assign->schema:teams:reads_table",
+      "source": "api:tickets.assign",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "api:tickets.assign->schema:ticketTags:reads_table",
+      "source": "api:tickets.assign",
+      "target": "schema:ticketTags",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref ticketTags"
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts->api:tickets.create:defines",
+      "source": "file:apps/demo/convex/tickets.ts",
+      "target": "api:tickets.create",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "mutation"
+    },
+    {
+      "id": "api:tickets.create->schema:tickets:reads_table",
+      "source": "api:tickets.create",
+      "target": "schema:tickets",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "ctx.db.query(\"tickets\""
+    },
+    {
+      "id": "api:tickets.create->schema:tickets:exposes",
+      "source": "api:tickets.create",
+      "target": "schema:tickets",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.create->schema:auditEvents:writes_table",
+      "source": "api:tickets.create",
+      "target": "schema:auditEvents",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"auditEvents\""
+    },
+    {
+      "id": "api:tickets.create->schema:auditEvents:exposes",
+      "source": "api:tickets.create",
+      "target": "schema:auditEvents",
+      "kind": "exposes",
+      "approximate": false,
+      "evidence": "handler uses table"
+    },
+    {
+      "id": "api:tickets.create->schema:tickets:writes_table",
+      "source": "api:tickets.create",
+      "target": "schema:tickets",
+      "kind": "writes_table",
+      "approximate": false,
+      "evidence": "ctx.db.insert(\"tickets\""
+    },
+    {
+      "id": "api:tickets.create->schema:users:reads_table",
+      "source": "api:tickets.create",
+      "target": "schema:users",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref users"
+    },
+    {
+      "id": "api:tickets.create->schema:teams:reads_table",
+      "source": "api:tickets.create",
+      "target": "schema:teams",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref teams"
+    },
+    {
+      "id": "api:tickets.create->schema:ticketTags:reads_table",
+      "source": "api:tickets.create",
+      "target": "schema:ticketTags",
+      "kind": "reads_table",
+      "approximate": false,
+      "evidence": "string ref ticketTags"
+    },
+    {
+      "id": "file:apps/demo/shared/status.ts->other:isAllowedStatusTransition:defines",
+      "source": "file:apps/demo/shared/status.ts",
+      "target": "other:isAllowedStatusTransition",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/shared/status.ts->other:statusLabel:defines",
+      "source": "file:apps/demo/shared/status.ts",
+      "target": "other:statusLabel",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/shared/status.ts->other:statusTone:defines",
+      "source": "file:apps/demo/shared/status.ts",
+      "target": "other:statusTone",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/shared/status.ts->other:priorityRank:defines",
+      "source": "file:apps/demo/shared/status.ts",
+      "target": "other:priorityRank",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/shared/status.ts->other:priorityLabel:defines",
+      "source": "file:apps/demo/shared/status.ts",
+      "target": "other:priorityLabel",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->component:OfflineDemo:defines",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "component:OfflineDemo",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/AppShell.tsx->component:AppShell:defines",
+      "source": "file:apps/demo/src/AppShell.tsx",
+      "target": "component:AppShell",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketStatusBadge.tsx->component:TicketStatusBadge:defines",
+      "source": "file:apps/demo/src/components/TicketStatusBadge.tsx",
+      "target": "component:TicketStatusBadge",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketList.tsx->component:TicketList:defines",
+      "source": "file:apps/demo/src/components/TicketList.tsx",
+      "target": "component:TicketList",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/components/PriorityBadge.tsx->component:PriorityBadge:defines",
+      "source": "file:apps/demo/src/components/PriorityBadge.tsx",
+      "target": "component:PriorityBadge",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/components/StatusSelect.tsx->component:StatusSelect:defines",
+      "source": "file:apps/demo/src/components/StatusSelect.tsx",
+      "target": "component:StatusSelect",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/components/CommentList.tsx->component:CommentList:defines",
+      "source": "file:apps/demo/src/components/CommentList.tsx",
+      "target": "component:CommentList",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/components/UserAvatar.tsx->component:UserAvatar:defines",
+      "source": "file:apps/demo/src/components/UserAvatar.tsx",
+      "target": "component:UserAvatar",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "route:/->page:AppShell:routes_to",
+      "source": "route:/",
+      "target": "page:AppShell",
+      "kind": "routes_to",
+      "approximate": false,
+      "evidence": "path /"
+    },
+    {
+      "id": "route:/tickets/:ticketId->page:TicketListPage:routes_to",
+      "source": "route:/tickets/:ticketId",
+      "target": "page:TicketListPage",
+      "kind": "routes_to",
+      "approximate": false,
+      "evidence": "path /tickets/:ticketId"
+    },
+    {
+      "id": "route:/users->page:TicketDetailPage:routes_to",
+      "source": "route:/users",
+      "target": "page:TicketDetailPage",
+      "kind": "routes_to",
+      "approximate": false,
+      "evidence": "path /users"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTicket.ts->hook:useTicket:defines",
+      "source": "file:apps/demo/src/hooks/useTicket.ts",
+      "target": "hook:useTicket",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useComments.ts->hook:useComments:defines",
+      "source": "file:apps/demo/src/hooks/useComments.ts",
+      "target": "hook:useComments",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useUsers.ts->hook:useUsers:defines",
+      "source": "file:apps/demo/src/hooks/useUsers.ts",
+      "target": "hook:useUsers",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTickets.ts->hook:useTickets:defines",
+      "source": "file:apps/demo/src/hooks/useTickets.ts",
+      "target": "hook:useTickets",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTeams.ts->hook:useTeams:defines",
+      "source": "file:apps/demo/src/hooks/useTeams.ts",
+      "target": "hook:useTeams",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/pages/UsersPage.tsx->page:UsersPage:defines",
+      "source": "file:apps/demo/src/pages/UsersPage.tsx",
+      "target": "page:UsersPage",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketListPage.tsx->page:TicketListPage:defines",
+      "source": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "target": "page:TicketListPage",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->page:TicketDetailPage:defines",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "page:TicketDetailPage",
+      "kind": "defines",
+      "approximate": false,
+      "evidence": "export"
+    },
+    {
+      "id": "file:apps/demo/convex/comments.ts->file:apps/demo/convex/_generated/server.ts:imports",
+      "source": "file:apps/demo/convex/comments.ts",
+      "target": "file:apps/demo/convex/_generated/server.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./_generated/server"
+    },
+    {
+      "id": "file:apps/demo/convex/seed.ts->file:apps/demo/convex/_generated/server.ts:imports",
+      "source": "file:apps/demo/convex/seed.ts",
+      "target": "file:apps/demo/convex/_generated/server.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./_generated/server"
+    },
+    {
+      "id": "file:apps/demo/convex/teams.ts->file:apps/demo/convex/_generated/server.ts:imports",
+      "source": "file:apps/demo/convex/teams.ts",
+      "target": "file:apps/demo/convex/_generated/server.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./_generated/server"
+    },
+    {
+      "id": "file:apps/demo/convex/users.ts->file:apps/demo/convex/_generated/server.ts:imports",
+      "source": "file:apps/demo/convex/users.ts",
+      "target": "file:apps/demo/convex/_generated/server.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./_generated/server"
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts->file:apps/demo/convex/_generated/server.ts:imports",
+      "source": "file:apps/demo/convex/tickets.ts",
+      "target": "file:apps/demo/convex/_generated/server.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./_generated/server"
+    },
+    {
+      "id": "file:apps/demo/convex/tickets.ts->file:apps/demo/shared/status.ts:imports",
+      "source": "file:apps/demo/convex/tickets.ts",
+      "target": "file:apps/demo/shared/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../shared/status"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->file:apps/demo/src/components/CommentList.tsx:imports",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "file:apps/demo/src/components/CommentList.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./components/CommentList"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->file:apps/demo/src/components/PriorityBadge.tsx:imports",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "file:apps/demo/src/components/PriorityBadge.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./components/PriorityBadge"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->file:apps/demo/src/components/StatusSelect.tsx:imports",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "file:apps/demo/src/components/StatusSelect.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./components/StatusSelect"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->file:apps/demo/src/components/TicketList.tsx:imports",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "file:apps/demo/src/components/TicketList.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./components/TicketList"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->file:apps/demo/src/components/TicketStatusBadge.tsx:imports",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "file:apps/demo/src/components/TicketStatusBadge.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./components/TicketStatusBadge"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->file:apps/demo/src/components/UserAvatar.tsx:imports",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "file:apps/demo/src/components/UserAvatar.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./components/UserAvatar"
+    },
+    {
+      "id": "file:apps/demo/src/OfflineDemo.tsx->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/OfflineDemo.tsx",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./lib/status"
+    },
+    {
+      "id": "file:apps/demo/src/main.tsx->file:apps/demo/src/routes.tsx:imports",
+      "source": "file:apps/demo/src/main.tsx",
+      "target": "file:apps/demo/src/routes.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./routes"
+    },
+    {
+      "id": "file:apps/demo/src/main.tsx->file:apps/demo/src/OfflineDemo.tsx:imports",
+      "source": "file:apps/demo/src/main.tsx",
+      "target": "file:apps/demo/src/OfflineDemo.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./OfflineDemo"
+    },
+    {
+      "id": "file:apps/demo/src/main.tsx->file:apps/demo/src/styles.css:imports",
+      "source": "file:apps/demo/src/main.tsx",
+      "target": "file:apps/demo/src/styles.css",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./styles.css"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketStatusBadge.tsx->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/components/TicketStatusBadge.tsx",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../lib/status"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketList.tsx->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/components/TicketList.tsx",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../lib/status"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketList.tsx->file:apps/demo/src/components/PriorityBadge.tsx:imports",
+      "source": "file:apps/demo/src/components/TicketList.tsx",
+      "target": "file:apps/demo/src/components/PriorityBadge.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./PriorityBadge"
+    },
+    {
+      "id": "file:apps/demo/src/components/TicketList.tsx->file:apps/demo/src/components/TicketStatusBadge.tsx:imports",
+      "source": "file:apps/demo/src/components/TicketList.tsx",
+      "target": "file:apps/demo/src/components/TicketStatusBadge.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./TicketStatusBadge"
+    },
+    {
+      "id": "file:apps/demo/src/components/PriorityBadge.tsx->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/components/PriorityBadge.tsx",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../lib/status"
+    },
+    {
+      "id": "file:apps/demo/src/components/StatusSelect.tsx->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/components/StatusSelect.tsx",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../lib/status"
+    },
+    {
+      "id": "file:apps/demo/src/components/CommentList.tsx->file:apps/demo/src/components/UserAvatar.tsx:imports",
+      "source": "file:apps/demo/src/components/CommentList.tsx",
+      "target": "file:apps/demo/src/components/UserAvatar.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./UserAvatar"
+    },
+    {
+      "id": "file:apps/demo/src/routes.tsx->file:apps/demo/src/AppShell.tsx:imports",
+      "source": "file:apps/demo/src/routes.tsx",
+      "target": "file:apps/demo/src/AppShell.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./AppShell"
+    },
+    {
+      "id": "file:apps/demo/src/routes.tsx->file:apps/demo/src/pages/TicketDetailPage.tsx:imports",
+      "source": "file:apps/demo/src/routes.tsx",
+      "target": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./pages/TicketDetailPage"
+    },
+    {
+      "id": "file:apps/demo/src/routes.tsx->file:apps/demo/src/pages/TicketListPage.tsx:imports",
+      "source": "file:apps/demo/src/routes.tsx",
+      "target": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./pages/TicketListPage"
+    },
+    {
+      "id": "file:apps/demo/src/routes.tsx->file:apps/demo/src/pages/UsersPage.tsx:imports",
+      "source": "file:apps/demo/src/routes.tsx",
+      "target": "file:apps/demo/src/pages/UsersPage.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./pages/UsersPage"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTicket.ts->file:apps/demo/convex/_generated/api.ts:imports",
+      "source": "file:apps/demo/src/hooks/useTicket.ts",
+      "target": "file:apps/demo/convex/_generated/api.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/api"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTicket.ts->file:apps/demo/convex/_generated/dataModel.ts:imports",
+      "source": "file:apps/demo/src/hooks/useTicket.ts",
+      "target": "file:apps/demo/convex/_generated/dataModel.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/dataModel"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useComments.ts->file:apps/demo/convex/_generated/api.ts:imports",
+      "source": "file:apps/demo/src/hooks/useComments.ts",
+      "target": "file:apps/demo/convex/_generated/api.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/api"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useComments.ts->file:apps/demo/convex/_generated/dataModel.ts:imports",
+      "source": "file:apps/demo/src/hooks/useComments.ts",
+      "target": "file:apps/demo/convex/_generated/dataModel.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/dataModel"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useUsers.ts->file:apps/demo/convex/_generated/api.ts:imports",
+      "source": "file:apps/demo/src/hooks/useUsers.ts",
+      "target": "file:apps/demo/convex/_generated/api.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/api"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTickets.ts->file:apps/demo/convex/_generated/api.ts:imports",
+      "source": "file:apps/demo/src/hooks/useTickets.ts",
+      "target": "file:apps/demo/convex/_generated/api.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/api"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTickets.ts->file:apps/demo/convex/_generated/dataModel.ts:imports",
+      "source": "file:apps/demo/src/hooks/useTickets.ts",
+      "target": "file:apps/demo/convex/_generated/dataModel.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/dataModel"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTickets.ts->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/hooks/useTickets.ts",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../lib/status"
+    },
+    {
+      "id": "file:apps/demo/src/hooks/useTeams.ts->file:apps/demo/convex/_generated/api.ts:imports",
+      "source": "file:apps/demo/src/hooks/useTeams.ts",
+      "target": "file:apps/demo/convex/_generated/api.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/api"
+    },
+    {
+      "id": "test:apps/demo/src/lib/status.test.ts->file:apps/demo/src/lib/status.ts:imports",
+      "source": "test:apps/demo/src/lib/status.test.ts",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "./status"
+    },
+    {
+      "id": "file:apps/demo/src/pages/UsersPage.tsx->file:apps/demo/src/components/UserAvatar.tsx:imports",
+      "source": "file:apps/demo/src/pages/UsersPage.tsx",
+      "target": "file:apps/demo/src/components/UserAvatar.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../components/UserAvatar"
+    },
+    {
+      "id": "file:apps/demo/src/pages/UsersPage.tsx->file:apps/demo/src/hooks/useTeams.ts:imports",
+      "source": "file:apps/demo/src/pages/UsersPage.tsx",
+      "target": "file:apps/demo/src/hooks/useTeams.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../hooks/useTeams"
+    },
+    {
+      "id": "file:apps/demo/src/pages/UsersPage.tsx->file:apps/demo/src/hooks/useUsers.ts:imports",
+      "source": "file:apps/demo/src/pages/UsersPage.tsx",
+      "target": "file:apps/demo/src/hooks/useUsers.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../hooks/useUsers"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketListPage.tsx->file:apps/demo/src/components/TicketList.tsx:imports",
+      "source": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "target": "file:apps/demo/src/components/TicketList.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../components/TicketList"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketListPage.tsx->file:apps/demo/src/hooks/useTeams.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "target": "file:apps/demo/src/hooks/useTeams.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../hooks/useTeams"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketListPage.tsx->file:apps/demo/src/hooks/useTickets.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "target": "file:apps/demo/src/hooks/useTickets.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../hooks/useTickets"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketListPage.tsx->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../lib/status"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketListPage.tsx->file:apps/demo/convex/_generated/dataModel.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketListPage.tsx",
+      "target": "file:apps/demo/convex/_generated/dataModel.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/dataModel"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/convex/_generated/api.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/convex/_generated/api.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/api"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/convex/_generated/dataModel.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/convex/_generated/dataModel.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../../convex/_generated/dataModel"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/components/CommentList.tsx:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/components/CommentList.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../components/CommentList"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/components/PriorityBadge.tsx:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/components/PriorityBadge.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../components/PriorityBadge"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/components/StatusSelect.tsx:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/components/StatusSelect.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../components/StatusSelect"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/components/TicketStatusBadge.tsx:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/components/TicketStatusBadge.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../components/TicketStatusBadge"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/components/UserAvatar.tsx:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/components/UserAvatar.tsx",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../components/UserAvatar"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/hooks/useComments.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/hooks/useComments.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../hooks/useComments"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/hooks/useTicket.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/hooks/useTicket.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../hooks/useTicket"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/hooks/useUsers.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/hooks/useUsers.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../hooks/useUsers"
+    },
+    {
+      "id": "file:apps/demo/src/pages/TicketDetailPage.tsx->file:apps/demo/src/lib/status.ts:imports",
+      "source": "file:apps/demo/src/pages/TicketDetailPage.tsx",
+      "target": "file:apps/demo/src/lib/status.ts",
+      "kind": "imports",
+      "approximate": false,
+      "evidence": "../lib/status"
+    },
+    {
+      "id": "component:OfflineDemo->component:TicketList:renders",
+      "source": "component:OfflineDemo",
+      "target": "component:TicketList",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<TicketList"
+    },
+    {
+      "id": "component:OfflineDemo->component:TicketStatusBadge:renders",
+      "source": "component:OfflineDemo",
+      "target": "component:TicketStatusBadge",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<TicketStatusBadge"
+    },
+    {
+      "id": "component:OfflineDemo->component:PriorityBadge:renders",
+      "source": "component:OfflineDemo",
+      "target": "component:PriorityBadge",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<PriorityBadge"
+    },
+    {
+      "id": "component:OfflineDemo->component:StatusSelect:renders",
+      "source": "component:OfflineDemo",
+      "target": "component:StatusSelect",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<StatusSelect"
+    },
+    {
+      "id": "component:OfflineDemo->component:CommentList:renders",
+      "source": "component:OfflineDemo",
+      "target": "component:CommentList",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<CommentList"
+    },
+    {
+      "id": "component:OfflineDemo->component:UserAvatar:renders",
+      "source": "component:OfflineDemo",
+      "target": "component:UserAvatar",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<UserAvatar"
+    },
+    {
+      "id": "component:TicketList->component:TicketStatusBadge:renders",
+      "source": "component:TicketList",
+      "target": "component:TicketStatusBadge",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<TicketStatusBadge"
+    },
+    {
+      "id": "component:TicketList->component:PriorityBadge:renders",
+      "source": "component:TicketList",
+      "target": "component:PriorityBadge",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<PriorityBadge"
+    },
+    {
+      "id": "component:CommentList->component:UserAvatar:renders",
+      "source": "component:CommentList",
+      "target": "component:UserAvatar",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<UserAvatar"
+    },
+    {
+      "id": "hook:useTicket->api:tickets.getById:calls_api",
+      "source": "hook:useTicket",
+      "target": "api:tickets.getById",
+      "kind": "calls_api",
+      "approximate": true,
+      "evidence": "api.tickets.getById"
+    },
+    {
+      "id": "hook:useComments->api:comments.listByTicket:calls_api",
+      "source": "hook:useComments",
+      "target": "api:comments.listByTicket",
+      "kind": "calls_api",
+      "approximate": true,
+      "evidence": "api.comments.listByTicket"
+    },
+    {
+      "id": "hook:useUsers->api:users.list:calls_api",
+      "source": "hook:useUsers",
+      "target": "api:users.list",
+      "kind": "calls_api",
+      "approximate": true,
+      "evidence": "api.users.list"
+    },
+    {
+      "id": "hook:useTickets->api:tickets.list:calls_api",
+      "source": "hook:useTickets",
+      "target": "api:tickets.list",
+      "kind": "calls_api",
+      "approximate": true,
+      "evidence": "api.tickets.list"
+    },
+    {
+      "id": "hook:useTeams->api:teams.list:calls_api",
+      "source": "hook:useTeams",
+      "target": "api:teams.list",
+      "kind": "calls_api",
+      "approximate": true,
+      "evidence": "api.teams.list"
+    },
+    {
+      "id": "page:UsersPage->hook:useUsers:uses_hook",
+      "source": "page:UsersPage",
+      "target": "hook:useUsers",
+      "kind": "uses_hook",
+      "approximate": false,
+      "evidence": "useUsers("
+    },
+    {
+      "id": "page:UsersPage->hook:useTeams:uses_hook",
+      "source": "page:UsersPage",
+      "target": "hook:useTeams",
+      "kind": "uses_hook",
+      "approximate": false,
+      "evidence": "useTeams("
+    },
+    {
+      "id": "page:UsersPage->component:UserAvatar:renders",
+      "source": "page:UsersPage",
+      "target": "component:UserAvatar",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<UserAvatar"
+    },
+    {
+      "id": "page:TicketListPage->hook:useTeams:uses_hook",
+      "source": "page:TicketListPage",
+      "target": "hook:useTeams",
+      "kind": "uses_hook",
+      "approximate": false,
+      "evidence": "useTeams("
+    },
+    {
+      "id": "page:TicketListPage->hook:useTickets:uses_hook",
+      "source": "page:TicketListPage",
+      "target": "hook:useTickets",
+      "kind": "uses_hook",
+      "approximate": false,
+      "evidence": "useTickets("
+    },
+    {
+      "id": "page:TicketListPage->component:TicketList:renders",
+      "source": "page:TicketListPage",
+      "target": "component:TicketList",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<TicketList"
+    },
+    {
+      "id": "page:TicketDetailPage->api:tickets.updateStatus:calls_api",
+      "source": "page:TicketDetailPage",
+      "target": "api:tickets.updateStatus",
+      "kind": "calls_api",
+      "approximate": true,
+      "evidence": "api.tickets.updateStatus"
+    },
+    {
+      "id": "page:TicketDetailPage->api:tickets.assign:calls_api",
+      "source": "page:TicketDetailPage",
+      "target": "api:tickets.assign",
+      "kind": "calls_api",
+      "approximate": true,
+      "evidence": "api.tickets.assign"
+    },
+    {
+      "id": "page:TicketDetailPage->hook:useTicket:uses_hook",
+      "source": "page:TicketDetailPage",
+      "target": "hook:useTicket",
+      "kind": "uses_hook",
+      "approximate": false,
+      "evidence": "useTicket("
+    },
+    {
+      "id": "page:TicketDetailPage->hook:useComments:uses_hook",
+      "source": "page:TicketDetailPage",
+      "target": "hook:useComments",
+      "kind": "uses_hook",
+      "approximate": false,
+      "evidence": "useComments("
+    },
+    {
+      "id": "page:TicketDetailPage->hook:useUsers:uses_hook",
+      "source": "page:TicketDetailPage",
+      "target": "hook:useUsers",
+      "kind": "uses_hook",
+      "approximate": false,
+      "evidence": "useUsers("
+    },
+    {
+      "id": "page:TicketDetailPage->component:TicketStatusBadge:renders",
+      "source": "page:TicketDetailPage",
+      "target": "component:TicketStatusBadge",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<TicketStatusBadge"
+    },
+    {
+      "id": "page:TicketDetailPage->component:PriorityBadge:renders",
+      "source": "page:TicketDetailPage",
+      "target": "component:PriorityBadge",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<PriorityBadge"
+    },
+    {
+      "id": "page:TicketDetailPage->component:StatusSelect:renders",
+      "source": "page:TicketDetailPage",
+      "target": "component:StatusSelect",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<StatusSelect"
+    },
+    {
+      "id": "page:TicketDetailPage->component:UserAvatar:renders",
+      "source": "page:TicketDetailPage",
+      "target": "component:UserAvatar",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<UserAvatar"
+    },
+    {
+      "id": "page:TicketDetailPage->component:CommentList:renders",
+      "source": "page:TicketDetailPage",
+      "target": "component:CommentList",
+      "kind": "renders",
+      "approximate": true,
+      "evidence": "<CommentList"
+    }
+  ],
+  "stats": {
+    "nodeCount": 77,
+    "edgeCount": 206,
+    "byKind": {
+      "schema": 7,
+      "file": 31,
+      "api": 13,
+      "other": 5,
+      "component": 8,
+      "route": 3,
+      "page": 4,
+      "hook": 5,
+      "test": 1
+    },
+    "byEdgeKind": {
+      "defines": 41,
+      "writes_table": 19,
+      "exposes": 24,
+      "reads_table": 33,
+      "routes_to": 3,
+      "imports": 56,
+      "renders": 16,
+      "calls_api": 7,
+      "uses_hook": 7
+    }
+  },
+  "honesty": [
+    "This graph is a deterministic static approximation of stack relationships.",
+    "calls_api and renders edges are pattern-based, not a full typechecker call graph.",
+    "The pack is a starting neighborhood, not proof that every relevant file is included.",
+    "Always read the code; the graph does not replace reasoning.",
+    "Extraction uses TypeScript/Convex/React conventions (regex + import resolution), not full program analysis."
+  ]
+}

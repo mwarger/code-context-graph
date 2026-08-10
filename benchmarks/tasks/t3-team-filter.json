@@ -1,0 +1,14 @@
+{
+  "id": "T3",
+  "title": "Restrict ticket list to current user's team by default",
+  "prompt": "Change the ticket list so it defaults to the current user's team instead of showing all teams.",
+  "goldPaths": [
+    "apps/demo/src/pages/TicketListPage.tsx",
+    "apps/demo/src/hooks/useTickets.ts",
+    "apps/demo/convex/tickets.ts",
+    "apps/demo/src/hooks/useUsers.ts",
+    "apps/demo/convex/users.ts"
+  ],
+  "goldSymbols": ["TicketListPage", "useTickets", "list", "teamId"],
+  "notes": "Requires understanding list page filters + tickets.list args."
+}

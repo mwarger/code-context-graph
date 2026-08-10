@@ -1,0 +1,14 @@
+{
+  "id": "T4",
+  "title": "Show larger comment author avatars",
+  "prompt": "Make comment author avatars larger on the ticket detail page and ensure the author name remains aligned.",
+  "goldPaths": [
+    "apps/demo/src/components/CommentList.tsx",
+    "apps/demo/src/components/UserAvatar.tsx",
+    "apps/demo/src/pages/TicketDetailPage.tsx",
+    "apps/demo/src/hooks/useComments.ts",
+    "apps/demo/convex/comments.ts"
+  ],
+  "goldSymbols": ["CommentList", "UserAvatar", "listByTicket"],
+  "notes": "UI-heavy; graph helps find CommentList + avatar component."
+}
